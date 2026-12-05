@@ -108,6 +108,8 @@ h3 { font-size: clamp(1.7rem, 2.6vw, 2.25rem); line-height: 1.05; margin-block: 
 footer { border-top: 1px solid var(--line); }
 .foot { padding-block: 16px 142px; color: var(--muted); }
 .foot strong { color: var(--light); }
+.foot-info { display: grid; gap: .25rem; }
+.motto { font-size: .9rem; }
 .reveal.enter { animation: enter .65s ease both; }
 @keyframes enter { from { opacity: .35; transform: translateY(13px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 790px) {
